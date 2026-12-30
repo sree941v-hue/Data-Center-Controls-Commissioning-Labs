@@ -1,0 +1,12 @@
+Type,Protocol offset,Typical one-based reference,Point,Scale,Normal,Fault,Powerfail
+Coil,0,00001,Pump_Run,1,1,0,0
+Coil,1,00002,Pump_Alarm,1,0,1,0
+Coil,2,00003,Fan_Run,1,1,0,0
+Coil,3,00004,UPS_OnBattery,1,0,0,1
+Holding register,0,40001,Temperature_C,0.1,220,320,280
+Holding register,1,40002,Humidity_pct,0.1,450,450,450
+Holding register,2,40003,Voltage_V,0.1,4800,4800,0
+Holding register,3,40004,Current_A,0.1,1250,1250,0
+Holding register,4,40005,Frequency_Hz,0.01,6000,6000,0
+Holding register,5,40006,UPS_Battery_pct,1,100,100,95
+Holding register,6,40007,Power_kW,0.1,800,800,0
